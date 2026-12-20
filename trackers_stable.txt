@@ -63,5 +63,3 @@ http://tracker.internetwarriors.net:1337/announce
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 http://tracker.beeimg.com:6969/announce
 udp://tr4ck3r.duckdns.org:6969/announce
-udp://opentracker2.lain.moscow:6969/announce
-udp://opentracker.lain.moscow:6969/announce
